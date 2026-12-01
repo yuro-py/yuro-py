@@ -46,7 +46,7 @@
         <br><samp>Linux</samp>
       </td>
       <td align="center" width="110">
-        <img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%23D9D5CB" width="48" height="48" alt="NVIDIA Dynamo" />
+        <img src="https://raw.githubusercontent.com/ai-dynamo/dynamo/main/docs/fern/assets/img/dynamo-logo.svg" width="48" height="48" alt="NVIDIA Dynamo" />
         <br><samp>NVIDIA Dynamo</samp>
       </td>
       <td align="center" width="110">
@@ -54,12 +54,13 @@
         <br><samp>vLLM</samp>
       </td>
       <td align="center" width="110">
-        <img src="https://api.iconify.design/simple-icons/sglang.svg?color=%23D9D5CB" width="48" height="48" alt="SGLang" />
+        <img src="https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo.png" width="48" height="48" alt="SGLang" />
         <br><samp>SGLang</samp>
       </td>
     </tr>
   </table>
 </div>
+
 ---
 
 <div align="center">
