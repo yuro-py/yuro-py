@@ -75,14 +75,14 @@
   <br><br>
 
   <a href="https://yuro-py.github.io/">
-    <img src="https://img.shields.io/badge/-website-A6302B?style=flat&logo=googlechrome&logoColor=D9D5CB" alt="website" />
+    <img src="https://cdn.simpleicons.org/googlechrome/D9D5CB" width="32" height="32" alt="website" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://x.com/yur_o_0">
-    <img src="https://img.shields.io/badge/-x-A6302B?style=flat&logo=x&logoColor=D9D5CB" alt="x" />
+    <img src="https://cdn.simpleicons.org/x/D9D5CB" width="32" height="32" alt="x" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://huggingface.co/yuro-py">
-    <img src="https://img.shields.io/badge/-hugging_face-A6302B?style=flat&logo=huggingface&logoColor=D9D5CB" alt="huggingface" />
+    <img src="https://cdn.simpleicons.org/huggingface/D9D5CB" width="32" height="32" alt="huggingface" />
   </a>
 </div>
