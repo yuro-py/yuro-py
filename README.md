@@ -42,8 +42,8 @@
         <br><samp>PyTorch</samp>
       </td>
       <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
-        <br><samp>Linux</samp>
+        <img src="https://api.iconify.design/simple-icons/omarchy.svg?color=%23D9D5CB" width="48" height="48" alt="Omarchy" />
+        <br><samp>Omarchy</samp>
       </td>
       <td align="center" width="110">
         <img src="https://raw.githubusercontent.com/ai-dynamo/dynamo/main/docs/fern/assets/img/dynamo-logo.svg" width="48" height="48" alt="NVIDIA Dynamo" />
