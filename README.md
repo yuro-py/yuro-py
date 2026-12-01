@@ -50,7 +50,7 @@
         <br><samp>NVIDIA Dynamo</samp>
       </td>
       <td align="center" width="110">
-        <img src="https://api.iconify.design/simple-icons/vllm.svg?color=%23D9D5CB" width="48" height="48" alt="vLLM" />
+        <img src="https://raw.githubusercontent.com/vllm-project/media-kit/main/vLLM-Logo.svg" width="48" height="48" alt="vLLM" />
         <br><samp>vLLM</samp>
       </td>
       <td align="center" width="110">
