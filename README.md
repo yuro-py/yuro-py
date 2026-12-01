@@ -46,13 +46,20 @@
         <br><samp>Linux</samp>
       </td>
       <td align="center" width="110">
-        <img src="https://api.iconify.design/mdi/function-variant.svg?color=%23D9D5CB" width="48" height="48" alt="Mathematics" />
-        <br><samp>Mathematics</samp>
+        <img src="https://api.iconify.design/simple-icons/nvidia.svg?color=%23D9D5CB" width="48" height="48" alt="NVIDIA Dynamo" />
+        <br><samp>NVIDIA Dynamo</samp>
+      </td>
+      <td align="center" width="110">
+        <img src="https://api.iconify.design/simple-icons/vllm.svg?color=%23D9D5CB" width="48" height="48" alt="vLLM" />
+        <br><samp>vLLM</samp>
+      </td>
+      <td align="center" width="110">
+        <img src="https://api.iconify.design/simple-icons/sglang.svg?color=%23D9D5CB" width="48" height="48" alt="SGLang" />
+        <br><samp>SGLang</samp>
       </td>
     </tr>
   </table>
 </div>
-
 ---
 
 <div align="center">
