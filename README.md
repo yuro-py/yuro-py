@@ -70,19 +70,19 @@
 
   <br>
 
-  <img src="https://komarev.com/ghpvc/?username=yuro-py&style=flat-square&color=A6302B&labelColor=060606" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=yuro-py&label=views&color=A6302B&style=flat" alt="profile views" />
 
   <br><br>
 
   <a href="https://yuro-py.github.io/">
-    <img src="https://img.shields.io/badge/-website-A6302B?style=for-the-badge&logo=googlechrome&logoColor=D9D5CB" alt="website" />
+    <img src="https://img.shields.io/badge/-website-A6302B?style=flat&logo=googlechrome&logoColor=D9D5CB" alt="website" />
   </a>
   &nbsp;
   <a href="https://x.com/yur_o_0">
-    <img src="https://img.shields.io/badge/-x-A6302B?style=for-the-badge&logo=x&logoColor=D9D5CB" alt="x" />
+    <img src="https://img.shields.io/badge/-x-A6302B?style=flat&logo=x&logoColor=D9D5CB" alt="x" />
   </a>
   &nbsp;
   <a href="https://huggingface.co/yuro-py">
-    <img src="https://img.shields.io/badge/-hugging_face-A6302B?style=for-the-badge&logo=huggingface&logoColor=D9D5CB" alt="huggingface" />
+    <img src="https://img.shields.io/badge/-hugging_face-A6302B?style=flat&logo=huggingface&logoColor=D9D5CB" alt="huggingface" />
   </a>
 </div>
