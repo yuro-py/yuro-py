@@ -20,11 +20,11 @@
   <br><br>
 
   <h3>
-    <samp>vLLM Project</samp>
+    <samp>Distributed Inference</samp>
   </h3>
 
   <p>
-    <samp>Agentic Workload · Mixed Production Serving · Specialized Gateway on-top · SLA-class-aware routing · Hybrid KV caching</samp>
+    <samp>Agentic Serving · Disaggregation · Inference Optimization</samp>
   </p>
 </div>
 
