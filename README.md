@@ -3,7 +3,7 @@
   <h1>yuro</h1>
 
   <p>
-    <samp>🇮🇳 · 22</samp><br>
+    <samp>🇮🇳 · 22 · Available for Work</samp><br>
     <samp>Distributed Inference, Serving and Optimization</samp>
   </p>
 
