@@ -4,7 +4,7 @@
 
   <p>
     <samp>🇮🇳 · 22</samp><br>
-    <samp>Distributed Inference · Inference Optimization</samp>
+    <samp>Distributed Inference, Serving and Optimization</samp>
   </p>
 
   <p>
