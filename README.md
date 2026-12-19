@@ -1,88 +1,28 @@
 <div align="center">
-  <h1>
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=42&duration=1&pause=1&color=D9D5CB&center=true&vCenter=true&width=160&lines=yuro" />
-  </h1>
+
+  <h1>yuro</h1>
 
   <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=400&size=16&duration=1&pause=1&color=8B877D&center=true&vCenter=true&width=560&cursor=false&lines=Open+to+Work+%C2%B7+Inference+Serving+%26+Optimization" />
-  </p>
-
-  <p>
+    <samp>Open to Work · Inference Serving & Optimization</samp><br>
     <samp>🇮🇳 · 22</samp>
   </p>
-</div>
-
----
-
-<div align="center">
-  <img src="https://img.shields.io/badge/%E2%97%89-NOW-A6302B?style=for-the-badge&labelColor=060606" />
-
-  <br><br>
-
-  <h3>
-    <samp>Distributed Inference</samp>
-  </h3>
 
   <p>
-    <samp>Agentic Serving · Disaggregation · Inference Optimization</samp>
+    <samp><b>Now:</b> Distributed Inference — Agentic Serving · Disaggregation · Optimization</samp>
   </p>
-</div>
 
----
+  <p>
+    <samp><b>Arsenal:</b> PyTorch · vLLM · SGLang · NVIDIA Dynamo · Omarchy</samp>
+  </p>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/%E2%97%86-ARSENAL-8B877D?style=for-the-badge&labelColor=060606" />
-
-  <br><br>
-
-  <table>
-    <tr>
-      <td align="center" width="110">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
-        <br><samp>PyTorch</samp>
-      </td>
-      <td align="center" width="110">
-        <img src="https://api.iconify.design/simple-icons/omarchy.svg?color=%23D9D5CB" width="48" height="48" alt="Omarchy" />
-        <br><samp>Omarchy</samp>
-      </td>
-      <td align="center" width="110">
-        <img src="https://raw.githubusercontent.com/ai-dynamo/dynamo/main/docs/fern/assets/img/dynamo-logo.svg" width="48" height="48" alt="NVIDIA Dynamo" />
-        <br><samp>NVIDIA Dynamo</samp>
-      </td>
-      <td align="center" width="110">
-        <img src="https://raw.githubusercontent.com/vllm-project/media-kit/main/vLLM-Logo.svg" width="48" height="48" alt="vLLM" />
-        <br><samp>vLLM</samp>
-      </td>
-      <td align="center" width="110">
-        <img src="https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo.png" width="48" height="48" alt="SGLang" />
-        <br><samp>SGLang</samp>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<div align="center">
   <p>
     <samp><i>"fast and steady"</i></samp>
   </p>
 
-  <br>
+  <p>
+    <a href="https://yuro-py.github.io/">website</a> ·
+    <a href="https://x.com/yur_o_0">x</a> ·
+    <a href="https://huggingface.co/yuro-py">huggingface</a>
+  </p>
 
-  <img src="https://komarev.com/ghpvc/?username=yuro-py&label=views&color=A6302B&style=flat" alt="profile views" />
-
-  <br><br>
-
-  <a href="https://yuro-py.github.io/">
-    <img src="https://cdn.simpleicons.org/googlechrome/D9D5CB" width="32" height="32" alt="website" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/yur_o_0">
-    <img src="https://cdn.simpleicons.org/x/D9D5CB" width="32" height="32" alt="x" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://huggingface.co/yuro-py">
-    <img src="https://cdn.simpleicons.org/huggingface/D9D5CB" width="32" height="32" alt="huggingface" />
-  </a>
 </div>
